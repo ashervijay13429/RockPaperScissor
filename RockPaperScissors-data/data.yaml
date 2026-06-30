@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['paper', 'rock', 'scissor']
+
+roboflow:
+  workspace: white-devil-5are3
+  project: rockpaperscissors-iwk6c
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/white-devil-5are3/rockpaperscissors-iwk6c/dataset/3
